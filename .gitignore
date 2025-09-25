@@ -1,0 +1,17 @@
+# Ignore o arquivo .env
+.env
+
+# Ignore cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore pastas virtuais
+.venv/
+venv/
+ENV/
+
+# Ignore arquivos temporários
+*.zip
+*.log
